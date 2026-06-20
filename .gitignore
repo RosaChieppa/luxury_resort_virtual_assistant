@@ -1,0 +1,11 @@
+# Chiavi segrete e configurazioni locali
+.env
+
+# Cartelle di configurazione dell'ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# File di sistema fastidiosi
+.DS_Store
+Thumbs.db
